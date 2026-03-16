@@ -1,16 +1,50 @@
-## Hi there 👋
+# 👋 Hi, I'm Kevin (kdebonis1828)
 
-<!--
-**kdebonis1828/kdebonis1828** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Frontend Developer
+I specialize in building **modern, high-performance, and visually compelling web experiences**. My passion lies at the intersection of design and functionality, crafting clean, scalable, and maintainable code.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚙️ Tech Stack
+
+**Frontend & Mobile:**
+* ⚛️ **React.js / React Native**
+* 🛡️ **Next.js**
+* 🧩 **TypeScript**
+* ⚡ **Vite**
+* 🎨 **Material UI | TailwindCSS | Shadcnui**
+* 🎢 **Framer Motion** (Fluid animations & eye-catching transitions)
+* 🧠 **Zustand** (State management with localStorage persistence)
+* 🐳 **Docker**
+
+**Tools & Environment:**
+* 🐳 **Docker**
+* 🗂️ **Notion** (Planning & Documentation)
+* 🚀 **Agile Methodologies**
+
+---
+
+### 🧱 Core Focus
+
+* Building **intuitive interfaces** and **reusable components**.
+* Maintaining clear architecture and seamless experiences across web and mobile.
+* Continuous optimization of stack and developer workflow.
+* Applying **UI/UX principles** and micro-interactions to elevate user engagement.
+
+---
+
+### 🎸 Featured Project: [Rockfest Classics 🎵]
+
+
+
+---
+
+### 🌍 About Me
+
+I am currently preparing for my next professional chapter in **Germany** 🇩🇪, perfecting my German language skills while strengthening my expertise in the React ecosystem. 
+
+I’m a **growth-minded developer** committed to continuous improvement and product quality.
+
+> "Code is my way of designing solutions that inspire trust, usability, and emotion in everyone who uses them."
+
+---
