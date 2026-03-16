@@ -18,7 +18,6 @@ I specialize in building **modern, high-performance, and visually compelling web
 * 🐳 **Docker**
 
 **Tools & Environment:**
-* 🐳 **Docker**
 * 🗂️ **Notion** (Planning & Documentation)
 * 🚀 **Agile Methodologies**
 
