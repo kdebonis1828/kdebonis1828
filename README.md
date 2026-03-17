@@ -15,9 +15,9 @@ I specialize in building **modern, high-performance, and visually compelling web
 * 🎨 **Material UI | TailwindCSS | Shadcnui**
 * 🎢 **Framer Motion** (Fluid animations & eye-catching transitions)
 * 🧠 **Zustand** (State management with localStorage persistence)
-* 🐳 **Docker**
 
 **Tools & Environment:**
+* 🐳 **Docker** (Containerization & Local Dev)
 * 🗂️ **Notion** (Planning & Documentation)
 * 🚀 **Agile Methodologies**
 
